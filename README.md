@@ -25,10 +25,10 @@ This program integrates using an adaptive Dormand-Prince 5(4) with a fixed maxim
 Attitude is modeled as pitch and yaw only, this is ran by a PD controller with a rate limit of 0.087 rad/s.
 This program, no matter how realistic, will run into fidelity limits. We use a NASA program to simulation atmospheric density, this analytical approximation uses NRLMSISE-00 which is valid for the operating altitude the program uses. Also, the sun direction is fixed and the moon follows a circular equatorial orbit. There is no contact planes, plume impingement, propellant slosh or flexible-body model. I omitted these due to a few factors, I believe the value added would be diminishing and would add far more training time than what it is worth.
 
-### Force models
+## Force models
 Each spacecraft's acceleration is the sum of these following terms below plus its own thrust divided by its mass.
 
 Gravity:
 $$
-a_{grav} = - \fract{\mu}{r^3}**r**+\fract{3}{2}\fract{J_2 \mu R^2_E}{r^5}(x(\fract{5z^2}{r^2}-1),y(\fract{5z^2}{r^2}-1),z(\fract{5z^2}{r^2}-3))
+\a_{grav} = - \fract{\mu}{r^3}**r**+\fract{3}{2}\fract{J_2 \mu R^2_E}{r^5}(x(\fract{5z^2}{r^2}-1),y(\fract{5z^2}{r^2}-1),z(\fract{5z^2}{r^2}-3))
 $$
