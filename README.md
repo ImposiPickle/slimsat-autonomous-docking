@@ -30,5 +30,5 @@ Each spacecraft's acceleration is the sum of these following terms below plus it
 
 Gravity:
 $$
-\a_{grav} = - \fract{\mu}{r^3}**r**+\fract{3}{2}\fract{J_2 \mu R^2_E}{r^5}(x(\fract{5z^2}{r^2}-1),y(\fract{5z^2}{r^2}-1),z(\fract{5z^2}{r^2}-3))
+\mathbf{a}_{\text{grav}} = -\frac{\mu}{r^3}\mathbf{r} + \frac{3}{2}\frac{J_2 \mu R_E^2}{r^5}\left(x\left(\frac{5z^2}{r^2}-1\right),\, y\left(\frac{5z^2}{r^2}-1\right),\, z\left(\frac{5z^2}{r^2}-3\right)\right)
 $$
