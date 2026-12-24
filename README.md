@@ -173,7 +173,7 @@ A SQLite log at `slimsat_jax_run/slimsat_training.db` records updates, evaluatio
 
 ## Known limitations
 
-- No performance results yet, capture success rates, fuel use and robustness are unmeasured.
+- No performance results yet, capture success rates, fuel use and robustness is unmeasured.
 - Capture is too strict, stage 5 requires true port geometry, which is much harder than a proximity test.
 - Drag, the base density already depends on altitude, and the drag term applies a further altitude factor, so absolute drag is an approximate/
 - Attitude, the PD error is not wrapped at ± π, it rotates in large motions which makes it struggle in finer rotations.
